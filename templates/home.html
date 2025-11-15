@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop Billing Portal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2980b9, #6dd5fa);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+            width: 320px;
+        }
+        h1 {
+            color: #2980b9;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        a.button {
+            background-color: #2980b9;
+            color: white;
+            font-size: 1.4em;
+            font-weight: 700;
+            padding: 18px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 6px 15px rgba(41, 128, 185, 0.5);
+            user-select: none;
+        }
+        a.button:hover {
+            background-color: #1f618d;
+            box-shadow: 0 8px 20px rgba(31, 97, 141, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Billing Portal</h1>
+        <div class="btn-group">
+            <a href="/vendor-bill" class="button">Vendor Bill</a>
+            <a href="#" class="button" onclick="alert('Shop Bill form coming soon!')">Shop Bill</a>
+            <a href="#" class="button" onclick="alert('Contractor Bill form coming soon!')">Contractor Bill</a>
+        </div>
+    </div>
+</body>
+</html>
